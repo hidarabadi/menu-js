@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body class="h-screen bg-[#ebebeb]">
+    <main class="h-full flex justify-between">
+      <div
+        id="sidebar"
+        class="w-[500px] h-full bg-white flex flex-col gap-4 hidden-sidebar fixed top-0 left-0 transition-all duration-500"
+      >
+        <div class="flex justify-between items-center p-2 pr-6">
+          <img src="logo.svg" alt="" />
+          <button id="xsvg">
+            <svg
+              class="hover:fill-black"
+              fill="red "
+              width="30px"
+              height="30px"
+              viewBox="-3.5 0 19 19"
+              xmlns="http://www.w3.org/2000/svg"
+              class="cf-icon-svg"
+            >
+              <path
+                d="M11.383 13.644A1.03 1.03 0 0 1 9.928 15.1L6 11.172 2.072 15.1a1.03 1.03 0 1 1-1.455-1.456l3.928-3.928L.617 5.79a1.03 1.03 0 1 1 1.455-1.456L6 8.261l3.928-3.928a1.03 1.03 0 0 1 1.455 1.456L7.455 9.716z"
+              />
+            </svg>
+          </button>
+        </div>
+        <ul class="flex flex-col">
+          <li
+            class="hover:bg-[#f8a5a5] pl-6 hover:pl-8 h-[59.2px] transition-all duration-700 flex items-center text-[25px] text-gray-500"
+          >
+            Home
+          </li>
+          <li
+            class="hover:bg-[#f8a5a5] pl-6 hover:pl-8 h-[59.2px] transition-all duration-700 flex items-center text-[25px] text-gray-500"
+          >
+            About
+          </li>
+          <li
+            class="hover:bg-[#f8a5a5] pl-6 hover:pl-8 h-[59.2px] transition-all duration-700 flex items-center text-[25px] text-gray-500"
+          >
+            Contact
+          </li>
+        </ul>
+      </div>
+      <div class="pr-11 pt-7 fixed top-0 right-0">
+        <button id="hamburgersvg">
+          <svg
+            class="hover:fill-black"
+            fill="red"
+            width="25px"
+            height="25px"
+            viewBox="0 0 16 16"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          >
+            <title>icn/menu</title>
+            <path
+              d="M2 3h12a1 1 0 0 1 0 2H2a1 1 0 1 1 0-2zm0 4h12a1 1 0 0 1 0 2H2a1 1 0 1 1 0-2zm0 4h12a1 1 0 0 1 0 2H2a1 1 0 0 1 0-2z"
+              id="a"
+            />
+          </svg>
+        </button>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
